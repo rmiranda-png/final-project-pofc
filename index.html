@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
+  <title>Crime in Chicago and New York City</title>
+  <style>
+    html { scroll-behavior: smooth; }
+    h2, #inspiration { scroll-margin-top: 80px; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-light navbar-light sticky-top">
+    <a class="navbar-brand" href="#">Crime in Chicago and New York</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-body">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbar-body">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="#inspiration">Inspiration</a></li>
+        <li class="nav-item"><a class="nav-link" href="#year2026">2026</a></li>
+        <li class="nav-item"><a class="nav-link" href="#happened">2015-2019</a></li>
+        <li class="nav-item"><a class="nav-link" href="#where">Where</a></li>
+        <li class="nav-item"><a class="nav-link" href="#when">When</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pandemic">Pandemic</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container my-4">
+
+    <!-- Carousel -->
+    <div id="news" class="carousel slide" data-ride="carousel" data-interval="3000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="news1.png" class="d-block w-100" alt="Fox News coverage of Chicago crime">
+        </div>
+        <div class="carousel-item">
+          <img src="news2.png" class="d-block w-100" alt="NBC coverage of a smuggling operation">
+        </div>
+        <div class="carousel-item">
+          <img src="news3.png" class="d-block w-100" alt="CBS coverage of a shooting in Chicago">
+        </div>
+        <div class="carousel-item">
+          <img src="news4.png" class="d-block w-100" alt="CBS coverage of a subway attack in Manhattan">
+        </div>
+      </div>
+      <a class="carousel-control-prev" href="#news" data-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </a>
+      <a class="carousel-control-next" href="#news" data-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </a>
+    </div>
+
+    <!-- Inspiration -->
+    <pre class="prettyprint lang-auto mt-4 text-wrap bg-light border rounded p-3" id="inspiration" style="font-size: 1.05rem;">People often judge how safe a city or neighborhood is based on headlines, which can be misleading when comparing places of varying sizes. Therefore, our aim is to transform real and reliable data into visualizations that allow people to properly judge how dangerous New York City and Chicago are in terms of crime.</pre>
+
+    <!-- Warning -->
+    <div class="alert alert-warning alert-dismissible fade show mx-auto text-center" role="alert" style="max-width: 700px;">
+      <h5>Before You Judge</h5>
+      These charts show crimes reported to police, not every crime that happens. Chicago and New York also record offenses differently, so compare rates per resident rather than raw counts, and never judge a neighborhood by a single number.
+      <button type="button" class="close" data-dismiss="alert" aria-label="close"><span aria-hidden="true">×</span></button>
+    </div>
+
+    <!-- Who this is useful for -->
+    <h2 class="h4 mt-4 mb-3">Who This Is Useful For</h2>
+    <div class="alert alert-primary mb-2" role="alert">
+      <h5>Prospective College Students, Workers, and People Relocating</h5>
+      Understand and compare neighborhood safety before choosing where to live or attend school.
+    </div>
+    <div class="alert alert-primary mb-2" role="alert">
+      <h5>Local Residents</h5>
+      Identify how crime has changed over time and which parts of the city are safer to visit.
+    </div>
+    <div class="alert alert-primary mb-2" role="alert">
+      <h5>Local Policymakers</h5>
+      Get an overview of what crimes are occurring, where, and when, to plan good solutions.
+    </div>
+
+    <!-- How Was 2026? -->
+    <h2 class="mt-5" id="year2026">How Was 2026?</h2>
+    <p>Victor's section.</p>
+
+    <!-- What Happened from 2015 to 2019? -->
+    <h2 class="mt-5" id="happened">What Happened from 2015 to 2019?</h2>
+    <p>Ryan's section.</p>
+
+    <!-- Where Does Crime Happen? -->
+    <h2 class="mt-5" id="where">Where Does Crime Happen?</h2>
+    <p>Victor's section.</p>
+
+    <!-- When Does Crime Happen? -->
+    <h2 class="mt-5" id="when">When Does Crime Happen?</h2>
+    <p>Victor's section.</p>
+
+    <!-- The Pandemic -->
+    <h2 class="mt-5" id="pandemic">The Pandemic</h2>
+    <p>Ryan's section.</p>
+
+    <hr class="mt-5">
+    <p class="text-muted">Data: Chicago and New York City open data portals. Team: Victor Ige and Ryan de Freitas Miranda.</p>
+
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+</body>
+</html>
