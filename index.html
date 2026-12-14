@@ -56,7 +56,7 @@
     </div>
 
     <!-- Inspiration -->
-    <pre class="prettyprint lang-auto mt-4 text-wrap bg-light border rounded p-3" id="inspiration" style="font-size: 1.05rem;">People often judge how safe a city or neighborhood is based on headlines, which can be misleading when comparing places of varying sizes. Therefore, our aim is to transform real and reliable data into visualizations that allow people to properly judge how dangerous New York City and Chicago are in terms of crime.</pre>
+    <pre class="prettyprint lang-auto mt-4 text-wrap bg-light border rounded p-3" id="inspiration" style="font-size: 1.05rem; font-family: inherit;">People often judge how safe a city or neighborhood is based on headlines, which can be misleading when comparing places of varying sizes. Therefore, our aim is to transform real and reliable data into visualizations that allow people to properly judge how dangerous New York City and Chicago are in terms of crime.</pre>
 
     <!-- Warning -->
     <div class="alert alert-warning alert-dismissible fade show mx-auto text-center" role="alert" style="max-width: 700px;">
@@ -80,37 +80,10 @@
       Get an overview of what crimes are occurring, where, and when, to plan good solutions.
     </div>
 
-    <!-- How to Use This Page -->
-    <h2 class="mt-5" id="howto">How to Use This Page</h2>
-    <p>Start with the notice above, then scroll through the sections. Hover over a chart to see exact values. The two videos below explain the page and the code behind it.</p>
-    <div class="row">
-      <div class="col-sm-6">
-        <div class="card text-center">
-          <div class="card-body ">
-            <h5>Demo (for everyone)</h5>
-            <!-- Replace the text below with:
-                 <div class="embed-responsive embed-responsive-16by9">
-                   <iframe class="embed-responsive-item" src="YOUR_YOUTUBE_EMBED_LINK" allowfullscreen></iframe>
-                 </div> -->
-            Demo video goes here
-          </div>
-        </div>
-      </div>
-      <div class="col-sm-6">
-        <div class="card text-center">
-          <div class="card-body ">
-            <h5>Code walkthrough (for Python programmers)</h5>
-            Code walkthrough video goes here
-          </div>
-        </div>
-      </div>
-    </div>
-
     <!-- How Was 2026? -->
     <h2 class="mt-5" id="year2026">How Was 2026?</h2>
     <p><strong>Data to information:</strong> We pulled every crime report from January 2026 from the New York City and Chicago open data portals. Raw counts make big places look worse, so we grouped the reports by borough or offense type and then divided by population to get crimes per 100,000 residents, which lets the two cities be compared fairly.</p>
-    <iframe src="./graph1.html" width="100%" height="500" frameborder="0"></iframe>
-    <div class='my-5'></div>
+    <iframe src="./graph1.html" width="100%" height="470" frameborder="0"></iframe>
     <div class="row">
       <div class="col-sm-6 col-md-4">
         <div class="card text-center">
@@ -135,8 +108,7 @@
       </div>
     </div>
     <div class='py-3 my-4'></div>
-    <iframe src="./graph2.html" width="100%" height="500" frameborder="0"></iframe>
-    <div class='my-5'></div>
+    <iframe src="./graph2.html" width="100%" height="470" frameborder="0"></iframe>
     <div class="row">
       <div class="col-sm-6 col-md-4">
         <div class="card text-center">
@@ -161,8 +133,7 @@
       </div>
     </div>
     <div class='py-3 my-4'></div>
-    <iframe src="./graph6.html" width="100%" height="500" frameborder="0"></iframe>
-    <div class='my-5'></div>
+    <iframe src="./graph6.html" width="100%" height="470" frameborder="0"></iframe>
     <div class="row">
       <div class="col-sm-6 col-md-4">
         <div class="card text-center">
@@ -187,8 +158,7 @@
       </div>
     </div>
     <div class='py-3 my-4'></div>
-    <iframe src="./graph5.html" width="100%" height="500" frameborder="0"></iframe>
-    <div class='my-5'></div>
+    <iframe src="./graph5.html" width="100%" height="470" frameborder="0"></iframe>
     <div class="row">
       <div class="col-sm-6 col-md-4">
         <div class="card text-center">
@@ -327,55 +297,43 @@
     <h2 class="mt-5" id="when">When Does Crime Happen?</h2>
     <p>Victor's section.</p>
 
-    <!-- The Pandemic -->
-    <h2 class="mt-5" id="pandemic">The Pandemic</h2>
-    <iframe src="./pandemic.html" width="100%" height="500" frameborder="0"></iframe>
-    <div class='my-5'></div>
-    <div class="row">
-      <div class="col-sm-6 col-md-4">
-        <div class="card text-center">
-          <img src="http://unsplash.it/300/200" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
-          <div class="card-body "> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis expedita incidunt tenetur repellendus vel quam aperiam sunt voluptate maiores dolorum.
-          </div>
-        </div>
-      </div>
-      <div class="col-sm-6 col-md-4">
-        <div class="card text-center">
-          <img src="http://unsplash.it/300/200" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
-          <div class="card-body "> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis expedita incidunt tenetur repellendus vel quam aperiam sunt voluptate maiores dolorum.
-          </div>
-        </div>
-      </div>
-      <div class="col-sm-6 col-md-4">
-        <div class="card text-center">
-          <img src="http://unsplash.it/300/200" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
-          <div class="card-body "> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis expedita incidunt tenetur repellendus vel quam aperiam sunt voluptate maiores dolorum.
-          </div>
-        </div>
-      </div>
+  </div>
+
+  <!-- The Pandemic -->
+  <div class="jumbotron jumbotron-fluid" id="pandemic">
+    <div class="container">
+      <h2>The Pandemic</h2>
+      <p>On September 1, 2020, CBS News reported that homicides had grown by 37% in 20 cities across the United States, mainly the large ones. The pandemic completely changed the dynamics of society and ended up raising a question: how was crime impacted? With fewer people on the streets and lockdowns, wouldn't the natural thing be for it to decrease? Let's see what the data from Chicago and New York say.</p>
     </div>
-    <div class='py-3 my-4'></div>
+  </div>
+
+  <div class="container">
+    <div class="embed-responsive embed-responsive-16by9">
+      <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/3jcRXZyzS_c" allow="web-share" allowfullscreen></iframe>
+    </div>
+    <div class='my-5'></div>
+    <iframe src="./pandemic.html" width="100%" height="500" frameborder="0"></iframe>
     <iframe src="./covid.html" width="100%" height="500" frameborder="0"></iframe>
     <div class='my-5'></div>
     <div class="row">
       <div class="col-sm-6 col-md-4">
         <div class="card text-center">
-          <img src="http://unsplash.it/300/200" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
-          <div class="card-body "> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis expedita incidunt tenetur repellendus vel quam aperiam sunt voluptate maiores dolorum.
+          <img src="icon-trend-both.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> Both cities had similar graph shapes for crimes per 100,000, suggesting that COVID may indeed have impacted how crime rose and fell, independently of the city; their lowest point was the same, around April 2020.
           </div>
         </div>
       </div>
       <div class="col-sm-6 col-md-4">
         <div class="card text-center">
-          <img src="http://unsplash.it/300/200" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
-          <div class="card-body "> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis expedita incidunt tenetur repellendus vel quam aperiam sunt voluptate maiores dolorum.
+          <img src="icon-covid-both.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> By the end of 2021, when COVID-19 cases reached their peak, the number of crimes per 100,000 residents barely changed, indicating that although COVID-19 impacted crime, the number of cases did not have a strong correlation with it.
           </div>
         </div>
       </div>
       <div class="col-sm-6 col-md-4">
         <div class="card text-center">
-          <img src="http://unsplash.it/300/200" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
-          <div class="card-body "> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis expedita incidunt tenetur repellendus vel quam aperiam sunt voluptate maiores dolorum.
+          <img src="icon-compare-both.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> Although New York had more COVID-19 cases in a big part of the period, Chicago persisted in having more crimes per 100,000 over the whole period.
           </div>
         </div>
       </div>
@@ -386,29 +344,29 @@
     <div class="row">
       <div class="col-sm-6 col-md-4">
         <div class="card text-center">
-          <img src="http://unsplash.it/300/200" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
-          <div class="card-body "> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis expedita incidunt tenetur repellendus vel quam aperiam sunt voluptate maiores dolorum.
+          <img src="icon-alert-both.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> Although 9 out of 12 types of crime fell in Chicago, and 8 in New York, there were still categories that rose over the period. Homicide increased in both, consistent with the CBS News report in the video above.
           </div>
         </div>
       </div>
       <div class="col-sm-6 col-md-4">
         <div class="card text-center">
-          <img src="http://unsplash.it/300/200" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
-          <div class="card-body "> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis expedita incidunt tenetur repellendus vel quam aperiam sunt voluptate maiores dolorum.
+          <img src="icon-car-nyc.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> Property crimes, including burglary and vehicle theft, grew significantly in New York, suggesting that with the reduction in tourists, criminals shifted their targets.
           </div>
         </div>
       </div>
       <div class="col-sm-6 col-md-4">
         <div class="card text-center">
-          <img src="http://unsplash.it/300/200" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
-          <div class="card-body "> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis expedita incidunt tenetur repellendus vel quam aperiam sunt voluptate maiores dolorum.
+          <img src="icon-pill-both.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> In both cities, the pandemic had a reducing effect on drug-related crimes, suggesting that isolation may have limited the drug trade.
           </div>
         </div>
       </div>
     </div>
 
     <hr class="mt-5">
-    <p class="text-muted">Data: Chicago and New York City open data portals. Team: Victor Ige and Ryan de Freitas Miranda.</p>
+    <p class="text-muted">Made by: Ryan de Freitas Miranda and Victor Ige</p>
 
   </div>
 
