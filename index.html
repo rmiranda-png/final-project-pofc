@@ -80,9 +80,138 @@
       Get an overview of what crimes are occurring, where, and when, to plan good solutions.
     </div>
 
+    <!-- How to Use This Page -->
+    <h2 class="mt-5" id="howto">How to Use This Page</h2>
+    <p>Start with the notice above, then scroll through the sections. Hover over a chart to see exact values. The two videos below explain the page and the code behind it.</p>
+    <div class="row">
+      <div class="col-sm-6">
+        <div class="card text-center">
+          <div class="card-body ">
+            <h5>Demo (for everyone)</h5>
+            <!-- Replace the text below with:
+                 <div class="embed-responsive embed-responsive-16by9">
+                   <iframe class="embed-responsive-item" src="YOUR_YOUTUBE_EMBED_LINK" allowfullscreen></iframe>
+                 </div> -->
+            Demo video goes here
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6">
+        <div class="card text-center">
+          <div class="card-body ">
+            <h5>Code walkthrough (for Python programmers)</h5>
+            Code walkthrough video goes here
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- How Was 2026? -->
     <h2 class="mt-5" id="year2026">How Was 2026?</h2>
-    <p>Victor's section.</p>
+    <p><strong>Data to information:</strong> We pulled every crime report from January 2026 from the New York City and Chicago open data portals. Raw counts make big places look worse, so we grouped the reports by borough or offense type and then divided by population to get crimes per 100,000 residents, which lets the two cities be compared fairly.</p>
+    <iframe src="./graph1.html" width="100%" height="500" frameborder="0"></iframe>
+    <div class='my-5'></div>
+    <div class="row">
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-place-nyc.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> <mark>___</mark> had the most reported crimes in January 2026, with about <mark>___</mark> reports, while <mark>___</mark> had the fewest.
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-alert-nyc.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> Each bar is split into felonies, misdemeanors, and violations, and <mark>___</mark> is the largest category in most boroughs.
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-compare-nyc.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> These are raw counts, so bigger boroughs will naturally look worse. The per-resident chart further down corrects for that.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class='py-3 my-4'></div>
+    <iframe src="./graph2.html" width="100%" height="500" frameborder="0"></iframe>
+    <div class='my-5'></div>
+    <div class="row">
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-count.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> <mark>___</mark> was the most common offense type in Chicago, making up roughly <mark>___</mark>% of reports.
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-trend.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> The next most common types were <mark>___</mark> and <mark>___</mark>, and a few types make up most of the total.
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-compare.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> Chicago and New York label offenses differently, so this chart shows Chicago's mix of crime and should not be compared category by category with New York's.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class='py-3 my-4'></div>
+    <iframe src="./graph6.html" width="100%" height="500" frameborder="0"></iframe>
+    <div class='my-5'></div>
+    <div class="row">
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-trend-nyc.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> After adjusting for population, <mark>___</mark> has the highest crime rate at about <mark>___</mark> reports per 100,000 residents.
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-count-nyc.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> The ranking of boroughs <mark>changed / stayed the same</mark> compared with the raw counts chart, which shows why population matters.
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-place-nyc.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> The gap between the highest and lowest borough is about <mark>___</mark> times, so crime is not spread evenly across the city.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class='py-3 my-4'></div>
+    <iframe src="./graph5.html" width="100%" height="500" frameborder="0"></iframe>
+    <div class='my-5'></div>
+    <div class="row">
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-alert.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> Follow the lines from an offense type to see how often it ended in an arrest. <mark>___</mark> had the highest share of arrests.
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-count.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> Most reports in every offense type ended with <mark>no arrest / an arrest</mark>, which says something about how often reports lead to an arrest.
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="card text-center">
+          <img src="icon-place.svg" class="card-img-top mx-auto mt-3" style="width: 55px; height: 55px; object-fit: cover;" alt="...">
+          <div class="card-body "> The domestic column shows that <mark>___</mark> is the offense type most often marked domestic.
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- What Happened from 2015 to 2019? -->
     <h2 class="mt-5" id="happened">What Happened from 2015 to 2019?</h2>
